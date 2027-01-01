@@ -1,4 +1,7 @@
 # Day 01 — d0wnp0ur iOS 27 Safari Exploit Kit
+![Day 01: d0wnp0ur iOS 27 Exploit Kit Infographic](day-01-d0wnp0ur-infographic.png)
+
+*Figure 1: Visual overview of the d0wnp0ur iOS 27 exploit kit, its reported attack chain, risks and defensive measures.*
 **Challenge date:** 1 January 2027  
 **Track:** Threat intelligence / Mobile security / Web exploitation
 
